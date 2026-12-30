@@ -587,3 +587,7 @@ git add . && git commit -m "Secure config"
 ---
 
 _Built with ❤️ for developers who value both security and simplicity._
+
+---
+
+More open-source tools by Dracon: [dracon.uk](https://dracon.uk)
